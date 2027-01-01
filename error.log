@@ -1,0 +1,10 @@
+2027-01-01T19:28:26.0107838+00:00 [note] settings.json is damaged; kept as settings.json.bad
+
+2027-01-01T19:28:26.0162406+00:00 [note] settings.json couldn't be read; the copy from the save before was used
+
+2027-01-01T19:28:26.0199737+00:00 [note] settings.json is damaged; kept as settings.json.bad
+
+2027-01-01T19:28:27.0725160+00:00 [note] held-settings.json is held by another program; it isn't saved over until Binder starts again
+
+2027-01-01T19:28:27.0731794+00:00 [note] held-settings.json couldn't be read; the copy from the save before was used
+
